@@ -1,0 +1,6 @@
+git status
+clear
+git add .
+git commit -m "Added"
+git restore testing.py
+rm testing.py
